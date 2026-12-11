@@ -1,5 +1,5 @@
 {
- "rule": "key = md5(lowercase 'owner/name'); head = default branch HEAD when last counted; only my non-merge commits on the default branch, except ones that only touch stats/progress.json; months by author date in UTC+08:00; langs = added lines of code files by language",
+ "rule": "key = md5(lowercase 'owner/name'); head = default branch HEAD when last counted; only my non-merge commits on the default branch, except ones that only touch stats/progress.json and 'Update GitHub stats' commits that only touch stats/progress.json + langs-*.svg; months by author date in UTC+08:00; langs = added lines of code files by language",
  "repos": {
   "3cc1eb86c49b3acec757063edcdc8042": {
    "months": {
@@ -16,7 +16,7 @@
   "69846a533a614763db366992ad8fa4aa": {
    "months": {
     "2026-12": {
-     "commits": 10,
+     "commits": 11,
      "add": 1115,
      "del": 311
     }
@@ -24,7 +24,7 @@
    "langs": {
     "Python": 84
    },
-   "head": "e71b91dfb97ba4ba3107f9b761fed1ac11662f30",
+   "head": "517cb538506d173ea21852415d73c65869210d6a",
    "updated": "2026-12-11"
   },
   "b0364f9727c5619fd48aae8a894a0631": {
@@ -111,7 +111,7 @@
     "Python": 428,
     "Dockerfile": 7
    },
-   "head": "b408b9092b645d2de6a9833a98fc1c0655994102",
+   "head": "71c97401c2ad6a2a6e2c3925c6c8644e64139275",
    "updated": "2026-12-11"
   },
   "ede3745e31c1dea970672df95d8a022e": {
