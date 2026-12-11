@@ -6,13 +6,17 @@
 <rect x="734.08" y="8" width="30.24" height="8" fill="#3572A5"/>
 <rect x="764.32" y="8" width="24.08" height="8" fill="#89e051"/>
 <rect x="788.39" y="8" width="8.78" height="8" fill="#dea584"/>
-<rect x="797.17" y="8" width="8.83" height="8" fill="#8B949E"/>
+<rect x="797.17" y="8" width="6.04" height="8" fill="#e34c26"/>
+<rect x="803.21" y="8" width="1.25" height="8" fill="#000080"/>
+<rect x="804.46" y="8" width="1.54" height="8" fill="#8B949E"/>
 </g>
 <g font-family="&quot;Segoe UI&quot;, Ubuntu, sans-serif" font-size="13px">
-<circle cx="71" cy="39.5" r="5" fill="#b07219"/><text x="84" y="44" fill="#1F2328">Java <tspan fill="#656D76">86.56%</tspan></text>
-<circle cx="348" cy="39.5" r="5" fill="#3178c6"/><text x="361" y="44" fill="#1F2328">TypeScript <tspan fill="#656D76">4.24%</tspan></text>
-<circle cx="625" cy="39.5" r="5" fill="#3572A5"/><text x="638" y="44" fill="#1F2328">Python <tspan fill="#656D76">3.87%</tspan></text>
-<circle cx="71" cy="63.5" r="5" fill="#89e051"/><text x="84" y="68" fill="#1F2328">Shell <tspan fill="#656D76">3.08%</tspan></text>
-<circle cx="348" cy="63.5" r="5" fill="#dea584"/><text x="361" y="68" fill="#1F2328">Rust <tspan fill="#656D76">1.12%</tspan></text>
-<circle cx="625" cy="63.5" r="5" fill="#8B949E"/><text x="638" y="68" fill="#1F2328">Other <tspan fill="#656D76">1.13%</tspan></text>
+<circle cx="49" cy="39.5" r="5" fill="#b07219"/><text x="62" y="44" fill="#1F2328">Java <tspan fill="#656D76">86.56%</tspan></text>
+<circle cx="245" cy="39.5" r="5" fill="#3178c6"/><text x="258" y="44" fill="#1F2328">TypeScript <tspan fill="#656D76">4.24%</tspan></text>
+<circle cx="440" cy="39.5" r="5" fill="#3572A5"/><text x="453" y="44" fill="#1F2328">Python <tspan fill="#656D76">3.87%</tspan></text>
+<circle cx="636" cy="39.5" r="5" fill="#89e051"/><text x="649" y="44" fill="#1F2328">Shell <tspan fill="#656D76">3.08%</tspan></text>
+<circle cx="49" cy="63.5" r="5" fill="#dea584"/><text x="62" y="68" fill="#1F2328">Rust <tspan fill="#656D76">1.12%</tspan></text>
+<circle cx="245" cy="63.5" r="5" fill="#e34c26"/><text x="258" y="68" fill="#1F2328">HTML <tspan fill="#656D76">0.77%</tspan></text>
+<circle cx="440" cy="63.5" r="5" fill="#000080"/><text x="453" y="68" fill="#1F2328">Lua <tspan fill="#656D76">0.16%</tspan></text>
+<circle cx="636" cy="63.5" r="5" fill="#8B949E"/><text x="649" y="68" fill="#1F2328">Other <tspan fill="#656D76">0.20%</tspan></text>
 </g></svg>
