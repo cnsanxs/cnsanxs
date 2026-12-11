@@ -1,0 +1,143 @@
+{
+ "rule": "key = md5(lowercase 'owner/name'); head = default branch HEAD when last counted; only my non-merge commits on the default branch, except ones that only touch stats/progress.json; months by author date in UTC+08:00; langs = added lines of code files by language",
+ "repos": {
+  "3cc1eb86c49b3acec757063edcdc8042": {
+   "months": {
+    "2026-10": {
+     "commits": 4,
+     "add": 180,
+     "del": 2
+    }
+   },
+   "langs": {},
+   "head": "1b8b581de6f389b68ea4eafa380551e0729f4f58",
+   "updated": "2026-12-11"
+  },
+  "69846a533a614763db366992ad8fa4aa": {
+   "months": {
+    "2026-12": {
+     "commits": 9,
+     "add": 1011,
+     "del": 291
+    }
+   },
+   "langs": {},
+   "head": "219e89d407586623ef2ffa54b144c1214d4eeba6",
+   "updated": "2026-12-11"
+  },
+  "b0364f9727c5619fd48aae8a894a0631": {
+   "months": {
+    "2026-05": {
+     "commits": 109,
+     "add": 37237,
+     "del": 8513
+    },
+    "2026-06": {
+     "commits": 7,
+     "add": 1267,
+     "del": 158
+    }
+   },
+   "langs": {
+    "TypeScript": 17802,
+    "Rust": 4709,
+    "JavaScript": 275,
+    "CSS": 176,
+    "HTML": 15
+   },
+   "head": "29ecfc1f3d015926b2edfb3c9c8274cd838c577a",
+   "updated": "2026-12-11"
+  },
+  "cdee245491385b970d8822bc19fc3803": {
+   "months": {
+    "2026-03": {
+     "commits": 23,
+     "add": 9463,
+     "del": 2193
+    },
+    "2026-04": {
+     "commits": 32,
+     "add": 5940,
+     "del": 2993
+    },
+    "2026-05": {
+     "commits": 34,
+     "add": 17705,
+     "del": 7207
+    },
+    "2026-06": {
+     "commits": 57,
+     "add": 37832,
+     "del": 5300
+    },
+    "2026-07": {
+     "commits": 29,
+     "add": 28405,
+     "del": 5383
+    },
+    "2026-08": {
+     "commits": 54,
+     "add": 55200,
+     "del": 6885
+    },
+    "2026-09": {
+     "commits": 87,
+     "add": 95262,
+     "del": 6713
+    },
+    "2026-10": {
+     "commits": 78,
+     "add": 81417,
+     "del": 65271
+    },
+    "2026-11": {
+     "commits": 91,
+     "add": 75115,
+     "del": 25967
+    },
+    "2026-12": {
+     "commits": 45,
+     "add": 46960,
+     "del": 10878
+    }
+   },
+   "langs": {
+    "Java": 362685,
+    "Shell": 12919,
+    "HTML": 3224,
+    "Lua": 670,
+    "Python": 428,
+    "Dockerfile": 7
+   },
+   "head": "d1f13659fefac0725389a283c47953205413fd45",
+   "updated": "2026-12-11"
+  },
+  "ede3745e31c1dea970672df95d8a022e": {
+   "months": {
+    "2026-10": {
+     "commits": 60,
+     "add": 12168,
+     "del": 2870
+    },
+    "2026-11": {
+     "commits": 22,
+     "add": 1477,
+     "del": 593
+    },
+    "2026-12": {
+     "commits": 18,
+     "add": 5968,
+     "del": 685
+    }
+   },
+   "langs": {
+    "Python": 15713,
+    "JavaScript": 330,
+    "Dockerfile": 23,
+    "Batchfile": 18
+   },
+   "head": "b4470668aebeb98bc71a94a5b10dc7410c6929c9",
+   "updated": "2026-12-11"
+  }
+ }
+}
