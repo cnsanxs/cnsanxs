@@ -15,7 +15,7 @@ In the age of AI, writing code gets easier and fighting entropy gets more valuab
 
 ## Skills
 
-<img src="skills.webp" width="100%" alt="Tech stack timeline from 2015 to now: Java, databases, microservices and containers, AI tools">
+<img src="skills.avif" width="100%" alt="Tech stack timeline from 2015 to now: Java, databases, microservices and containers, AI tools">
 
 ## GitHub Activity
 
